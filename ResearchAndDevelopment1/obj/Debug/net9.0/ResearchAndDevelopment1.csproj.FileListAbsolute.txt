@@ -1,0 +1,14 @@
+/Users/uzomaki/Research&Dev01/ResearchAndDevelopment1/bin/Debug/net9.0/ResearchAndDevelopment1
+/Users/uzomaki/Research&Dev01/ResearchAndDevelopment1/bin/Debug/net9.0/ResearchAndDevelopment1.deps.json
+/Users/uzomaki/Research&Dev01/ResearchAndDevelopment1/bin/Debug/net9.0/ResearchAndDevelopment1.runtimeconfig.json
+/Users/uzomaki/Research&Dev01/ResearchAndDevelopment1/bin/Debug/net9.0/ResearchAndDevelopment1.dll
+/Users/uzomaki/Research&Dev01/ResearchAndDevelopment1/bin/Debug/net9.0/ResearchAndDevelopment1.pdb
+/Users/uzomaki/Research&Dev01/ResearchAndDevelopment1/obj/Debug/net9.0/ResearchAndDevelopment1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/uzomaki/Research&Dev01/ResearchAndDevelopment1/obj/Debug/net9.0/ResearchAndDevelopment1.AssemblyInfoInputs.cache
+/Users/uzomaki/Research&Dev01/ResearchAndDevelopment1/obj/Debug/net9.0/ResearchAndDevelopment1.AssemblyInfo.cs
+/Users/uzomaki/Research&Dev01/ResearchAndDevelopment1/obj/Debug/net9.0/ResearchAndDevelopment1.csproj.CoreCompileInputs.cache
+/Users/uzomaki/Research&Dev01/ResearchAndDevelopment1/obj/Debug/net9.0/ResearchAndDevelopment1.dll
+/Users/uzomaki/Research&Dev01/ResearchAndDevelopment1/obj/Debug/net9.0/refint/ResearchAndDevelopment1.dll
+/Users/uzomaki/Research&Dev01/ResearchAndDevelopment1/obj/Debug/net9.0/ResearchAndDevelopment1.pdb
+/Users/uzomaki/Research&Dev01/ResearchAndDevelopment1/obj/Debug/net9.0/ResearchAndDevelopment1.genruntimeconfig.cache
+/Users/uzomaki/Research&Dev01/ResearchAndDevelopment1/obj/Debug/net9.0/ref/ResearchAndDevelopment1.dll
